@@ -127,7 +127,7 @@
         /* Skills Grid */
         .skills-container {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
             gap: 20px;
             margin-top: 2rem;
         }
@@ -146,27 +146,25 @@
             background: rgba(255, 255, 255, 0.1);
         }
 
-        /* Projects Section */
-        .project-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-            gap: 30px;
+        /* Projects Section (stacked one after another) */
+        .project-list {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
             margin-top: 2rem;
+            max-width: 900px;
         }
 
         .project-card {
             background: var(--secondary);
             border-radius: 20px;
             overflow: hidden;
-            transition: 0.4s;
+            transition: 0.3s;
             border: 1px solid rgba(255, 255, 255, 0.1);
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
         }
 
         .project-card:hover {
-            transform: scale(1.03);
+            transform: translateY(-4px);
             border-color: var(--accent-2);
         }
 
@@ -183,7 +181,7 @@
         .project-info p {
             font-size: 1rem;
             color: var(--text-dim);
-            margin-bottom: 1.5rem;
+            margin-bottom: 1.25rem;
         }
 
         .project-link {
@@ -192,7 +190,7 @@
             font-weight: bold;
             display: inline-flex;
             align-items: center;
-            gap: 5px;
+            gap: 6px;
             transition: 0.2s;
         }
 
@@ -271,17 +269,22 @@
                 <p>PyTorch, OpenCV, MediaPipe, Pandas, NumPy, Matplotlib, Scikit-Learn</p>
             </div>
             <div class="skill-card">
+                <i class="fas fa-database fa-2x" style="color: var(--accent-2)"></i>
+                <h3>Databases & ORM</h3>
+                <p>MySQL, MongoDB, SQLAlchemy</p>
+            </div>
+            <div class="skill-card">
                 <i class="fas fa-tools fa-2x" style="color: var(--accent-2)"></i>
-                <h3>Databases & Tools</h3>
-                <p>MySQL, MongoDB, SQLAlchemy, Git, GitHub, Linux (Ubuntu), VS Code</p>
+                <h3>Tools & Platforms</h3>
+                <p>Git, GitHub, Linux (Ubuntu), Kaggle, VS Code, Jupyter Notebook</p>
             </div>
         </div>
     </section>
 
     <section id="projects">
         <h2 style="font-size: 2.5rem; color: var(--accent-2); margin-bottom: 2rem;">Featured Projects</h2>
-        <div class="project-grid">
-            <!-- Real-Time Driver Drowsiness Detection & Local Voice Alert System -->
+        <div class="project-list">
+            <!-- 1. Real-Time Driver Drowsiness Detection & Local Voice Alert System -->
             <div class="project-card">
                 <div class="project-info">
                     <h3>Real-Time Driver Drowsiness Detection & Local Voice Alert System</h3>
@@ -290,13 +293,34 @@
                     <a href="https://github.com/driver-drowsiness-detection/driver-drowsiness-detection" target="_blank" rel="noopener noreferrer" class="project-link">View Repository <i class="fab fa-github"></i></a>
                 </div>
             </div>
-            <!-- ApartmentHub -->
+
+            <!-- 2. ApartmentHub -->
             <div class="project-card">
                 <div class="project-info">
                     <h3>ApartmentHub</h3>
                     <p style="font-weight: 600; color: var(--accent-1); margin-bottom: 0.5rem;">React.js, Vite, Python, FastAPI, MySQL, SQLAlchemy, JWT, CSS</p>
                     <p>Developed a full-stack apartment management app supporting tenant profiles, leases, maintenance tickets, rent, utility bills, and security deposits. Implemented JWT role-based authentication, admin dashboards, automated rent/utility splitting with verification logs, and dynamic REST API integration between frontend and database.</p>
                     <a href="https://github.com/Arushuuu/ApartmentHub" target="_blank" rel="noopener noreferrer" class="project-link">View Repository <i class="fab fa-github"></i></a>
+                </div>
+            </div>
+
+            <!-- 3. Elyra Assistant -->
+            <div class="project-card">
+                <div class="project-info">
+                    <h3>Elyra Assistant (Generative AI & RAG)</h3>
+                    <p style="font-weight: 600; color: var(--accent-1); margin-bottom: 0.5rem;">FastAPI, JavaScript, Ollama (Gemma LLM), RAG</p>
+                    <p>Engineered an AI-powered airline support chatbot using FastAPI, JavaScript, Ollama (Gemma LLM), and Retrieval-Augmented Generation (RAG) with separate frontend and backend architecture over an airline policy knowledge base.</p>
+                    <a href="https://github.com/Arushuuu" target="_blank" rel="noopener noreferrer" class="project-link">View GitHub <i class="fab fa-github"></i></a>
+                </div>
+            </div>
+
+            <!-- 4. Computer Networks Laboratory -->
+            <div class="project-card">
+                <div class="project-info">
+                    <h3>Technical Coursework: Computer Networks Laboratory</h3>
+                    <p style="font-weight: 600; color: var(--accent-1); margin-bottom: 0.5rem;">C, C++, Linux (Ubuntu)</p>
+                    <p>Implemented Dijkstra's shortest-path and Distance Vector routing, CRC/Hamming Code error detection and correction, Sliding Window ARQ protocols, Leaky Bucket congestion control, and DNS client-server communication.</p>
+                    <a href="https://github.com/Arushuuu" target="_blank" rel="noopener noreferrer" class="project-link">View GitHub <i class="fab fa-github"></i></a>
                 </div>
             </div>
         </div>
