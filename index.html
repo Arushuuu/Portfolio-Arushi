@@ -124,12 +124,14 @@
             background: var(--accent-2);
         }
 
-        /* Skills Grid */
+        /* Skills Grid - 3 on top, 2 centered below */
         .skills-container {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
             gap: 20px;
-            margin-top: 2rem;
+            margin: 2rem auto 0;
+            max-width: 1000px;
         }
 
         .skill-card {
@@ -139,6 +141,8 @@
             border: 1px solid var(--secondary);
             text-align: center;
             transition: 0.3s;
+            flex: 0 1 calc(33.333% - 20px);
+            min-width: 240px;
         }
 
         .skill-card:hover {
@@ -220,6 +224,7 @@
         @media (max-width: 768px) {
             .hero h1 { font-size: 3rem; }
             nav ul { display: none; }
+            .skill-card { flex: 1 1 100%; }
         }
     </style>
 </head>
@@ -251,7 +256,7 @@
     </section>
 
     <section id="skills" style="background: rgba(0,0,0,0.1);">
-        <h2 style="font-size: 2.5rem; color: var(--accent-1); margin-bottom: 2rem;">Technical Toolkit</h2>
+        <h2 style="font-size: 2.5rem; color: var(--accent-1); margin-bottom: 2rem; text-align: center;">Technical Toolkit</h2>
         <div class="skills-container">
             <div class="skill-card">
                 <i class="fas fa-code fa-2x" style="color: var(--accent-2)"></i>
